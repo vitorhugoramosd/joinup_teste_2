@@ -1,0 +1,5 @@
+service-discovery:12790:8761
+auth-service:12973:8084
+event-service:13026:8083
+ticket-service:13086:8085
+gateway-service:13256:8080
